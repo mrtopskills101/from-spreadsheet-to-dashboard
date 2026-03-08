@@ -1,0 +1,5 @@
+{
+  "name": "Spreadsheet Stats Dashboard",
+  "description": "Upload CSV files to visualize statistics and data insights via a dashboard.",
+  "requestFramePermissions": []
+}
